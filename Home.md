@@ -10,6 +10,8 @@ Part of Brian Ward's open learning lab at **[sumoward.github.io](https://sumowar
 - **[Architecture](Architecture)** — OCR pipeline, integer-cent split calculator, local storage, and Mermaid diagram
 - **[Usage and FAQ](Usage-and-FAQ)** — Snap → Assign → Split guide, math rules (tax/tip/service charge), privacy guarantees, and troubleshooting
 
+- **[AI & Agent Lessons Learned](AI-Lessons-Learned)** — Integer-cent financial math, on-device ML Kit OCR testing, and JVM vs. emulator boundaries
+
 ## What Was Explored Here
 
 - Combining **CameraX** with bundled **Google ML Kit Text Recognition** entirely on-device (no external LLM/OCR API keys)
